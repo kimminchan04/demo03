@@ -16,7 +16,7 @@ public class HomeController {
     @ResponseBody
     public String showMain() {
 
-        return "Hello, World" + siteName + "!!!";
+        return "Hello, World" + siteName + "!";
     }
 
     @GetMapping("/secretKey")
